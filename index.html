@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Patrick+Hand+SC&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
   <!-- NAV -->
@@ -142,7 +142,7 @@
           <h2 class="stack-title"><span class="tag-box">Experiência</span><span class="tag-box tag-box--pink tag-box--offset">na Vesti</span></h2>
           <div class="exp__intro">
             <p class="exp__when hand">estágio no financeiro · abril 2026 — atual</p>
-            <p>No financeiro, encontrei tarefas repetitivas que tomavam horas do time. Para cada uma, entendi o problema e criei uma automação. Abaixo está o que era cada problema, como resolvi e o que mudou.</p>
+            <p>No financeiro, encontrei tarefas repetitivas que tomavam horas do time. Para cada uma, entendi o problema e criei uma solução. Abaixo está o que era cada problema, como resolvi e o que mudou.</p>
           </div>
         </div>
 
@@ -161,6 +161,11 @@
             <a href="#case-03" class="impact__what">Faturas do mês</a>
             <span class="impact__row"><span class="impact__label hand">antes</span><s>uma por uma, à mão</s></span>
             <span class="impact__row"><span class="impact__label impact__label--now hand">agora</span><b>todas de uma vez</b></span>
+          </li>
+          <li>
+            <a href="#case-04" class="impact__what">Modernização do portal</a>
+            <span class="impact__row"><span class="impact__label hand">antes</span><s>sistema de 10 anos</s></span>
+            <span class="impact__row"><span class="impact__label impact__label--now hand">agora</span><b>versão nova, sem parar</b></span>
           </li>
         </ul>
 
@@ -326,6 +331,60 @@
 
             <footer class="case__foot">
               <ul class="tags"><li>Python</li><li>GitHub Actions</li><li>API REST</li><li>Google Sheets API</li><li>Power BI</li></ul>
+              <p class="project__note hand">código e dados confidenciais · descrição genérica</p>
+            </footer>
+          </article>
+          <article class="case reveal" id="case-04">
+            <header class="case__head">
+              <span class="project__num">04</span>
+              <div class="case__title">
+                <h3>Modernização do Portal <span class="hand case__status">em andamento</span></h3>
+                <p class="case__lead">Atualiza um sistema antigo, usado todo dia por clientes, sem tirar ninguém do ar.</p>
+              </div>
+            </header>
+
+            <div class="ps">
+              <div class="ps__box ps__box--problem">
+                <span class="ps__tag hand">o problema</span>
+                <p>Um portal de consultas usado pelos clientes da empresa roda numa tecnologia de <strong>mais de 10 anos</strong>, que já não recebe atualizações e <strong>não tem API</strong>: os dados de uso saíam à mão. Trocar tudo de uma vez podia <strong>derrubar o acesso</strong> de quem depende dele, inclusive sistemas de clientes ligados ao portal.</p>
+              </div>
+              <span class="ps__arrow" aria-hidden="true">→</span>
+              <div class="ps__box ps__box--solution">
+                <span class="ps__tag hand">como estou resolvendo</span>
+                <p>Refiz o portal numa <strong>versão moderna</strong>, com uma API para os dados de faturamento, correções de segurança e <strong>testes automáticos</strong>. A troca é <strong>aos poucos</strong>: as duas versões ficam no ar juntas, os clientes passam em etapas e os testes garantem que tudo o que funciona hoje continua igual. Também montei o calendário e os avisos para os usuários.</p>
+              </div>
+            </div>
+
+            <div class="cmp" role="table" aria-label="Como é hoje e como vai ficar: Modernização do Portal">
+              <div class="cmp__row cmp__row--head" role="row">
+                <span role="columnheader"><span class="sr-only">Ponto</span></span>
+                <span class="hand" role="columnheader">como é hoje</span>
+                <span class="hand" role="columnheader">como vai ficar</span>
+              </div>
+                <div class="cmp__row" role="row">
+                  <span class="cmp__what" role="rowheader">Tecnologia</span>
+                  <span class="cmp__before" role="cell"><span class="cmp__mini hand" aria-hidden="true">hoje</span>Versão de mais de 10 anos</span>
+                  <span class="cmp__now" role="cell"><span class="cmp__mini hand" aria-hidden="true">depois</span>Versão atual, em Docker</span>
+                </div>
+                <div class="cmp__row" role="row">
+                  <span class="cmp__what" role="rowheader">Dados de uso</span>
+                  <span class="cmp__before" role="cell"><span class="cmp__mini hand" aria-hidden="true">hoje</span>Tirados à mão para cobrar</span>
+                  <span class="cmp__now" role="cell"><span class="cmp__mini hand" aria-hidden="true">depois</span>API que entrega os números prontos</span>
+                </div>
+                <div class="cmp__row" role="row">
+                  <span class="cmp__what" role="rowheader">Segurança</span>
+                  <span class="cmp__before" role="cell"><span class="cmp__mini hand" aria-hidden="true">hoje</span>Proteções da época</span>
+                  <span class="cmp__now" role="cell"><span class="cmp__mini hand" aria-hidden="true">depois</span>Senhas protegidas, acesso seguro e testes a cada mudança</span>
+                </div>
+                <div class="cmp__row" role="row">
+                  <span class="cmp__what" role="rowheader">Para o usuário</span>
+                  <span class="cmp__before" role="cell"><span class="cmp__mini hand" aria-hidden="true">hoje</span>Risco de parar se mexer</span>
+                  <span class="cmp__now" role="cell"><span class="cmp__mini hand" aria-hidden="true">depois</span>Troca sem interrupção, com aviso antes de cada mudança</span>
+                </div>
+            </div>
+
+            <footer class="case__foot">
+              <ul class="tags"><li>PHP</li><li>Docker</li><li>MySQL</li><li>API REST</li><li>Testes automatizados</li><li>GitHub Actions</li></ul>
               <p class="project__note hand">código e dados confidenciais · descrição genérica</p>
             </footer>
           </article>
